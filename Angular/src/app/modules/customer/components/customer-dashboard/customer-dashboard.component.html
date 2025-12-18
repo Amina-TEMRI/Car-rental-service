@@ -1,0 +1,108 @@
+<div style="padding-top: 25px;"></div>
+<div class="top-image">
+  <img src="../../../../../assets/images/1.jpg" >
+</div>
+
+<div style="padding-top: 30px;"></div>
+
+<div style="width:92%; margin:0 auto">
+  <div class="row">
+
+    <!-- List Part -->
+    <div class="col-md-8">
+      <div *ngFor="let car of cars" class="card mb-3" style="background-color: #F8F8F8;">
+        <div class="row g-0">
+
+          <div class="col-md-4">
+            <img
+              [src]="car.processedImg"
+              class="img-fluid rounded-start"
+              alt="Car image for {{car.brand}} - {{car.name}}"
+              style="height: 80%; width: 92%; object-fit: cover; border-radius: 10px; margin-left:15px; margin-top:21px;"
+            />
+          </div>
+
+          <div class="col-md-8">
+            <div class="card-body">
+
+              <h5 class="card-title" style="cursor: pointer; color: #108ee9;">
+                {{car.brand}} - {{car.name}}
+              </h5>
+
+              <p class="card-text">{{car.description}}</p>
+
+              <hr>
+
+              <p class="card-text">
+                Price: <b>Rs.{{car.price}}</b> - Color: <b>{{car.color}}</b> - Year: <b>{{car.modelYear | date: 'yyyy'}}</b>
+                Transmission: <b>{{car.transmission}}</b> - Type: <b>{{car.type}}</b>
+              </p>
+
+              <hr>
+
+              <div class="text-end">
+                <button
+                  class="btn btn-sm ms-2"
+                  style="background-color: #108ee9; color: white; font-weight: bold; border: none;"
+                  routerLink="/customer/book_car/{{car.id}}">
+                  Book This Car
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contact Part (Right Column) -->
+    <div class="col-md-4">
+      <div class="card text-center" style="border: 1px solid #dcdcdc; padding: 20px;">
+        <div class="card-header bg-light d-flex align-items-center" style="border-bottom: none;">
+          <i class="bi bi-info-circle-fill" style="color: #7ac142; font-size: 24px; margin-right: 10px;"></i>
+          <h5 class="m-0" style="font-weight: bold;">Contact Support</h5>
+        </div>
+        <div class="card-body" style="border: 1px solid #dcdcdc; border-radius: 5px; margin-top: 10px;">
+          <h5 class="card-title" style="color: #0066cc; font-weight: bold;">Rent Car Support Service</h5>
+          <p class="card-text" style="color: #666;">
+            Welcome to our Rent Car Service. If you have any inquiries, please contact us.
+          </p>
+          <div class="contact-info" style="text-align: left;">
+            <p style="margin: 10px 0;">
+              <i class="bi bi-envelope" style="font-size: 18px; color: #0066cc; margin-right: 10px;"></i>
+              <a href="mailto:support@rentcar.com" style="color: #0066cc;">support@rentcar.com</a>
+            </p>
+            <p style="margin: 10px 0;">
+              <i class="bi bi-telephone" style="font-size: 18px; color: #ff4a4a; margin-right: 10px;"></i>
+              +212661442399
+            </p>
+            <p style="margin: 10px 0;">
+              <i class="bi bi-clock" style="font-size: 18px; color: #333; margin-right: 10px;"></i>
+              8:00 AM - 5:00 PM
+            </p>
+          </div>
+        </div>
+      </div>
+      <br>
+      <div class="card text-center" style="border: 1px solid #dcdcdc; padding: 20px;">
+        <div class="card-header bg-light d-flex align-items-center" style="border-bottom: none;">
+          <i class="bi bi-geo-alt-fill" style="color: #ff4a4a; font-size: 24px; margin-right: 10px;"></i>
+          <h5 class="m-0" style="font-weight: bold;">Our Location</h5>
+        </div>
+        <div class="card-body" style="border: 1px solid #dcdcdc; border-radius: 5px; margin-top: 10px;">
+          <h5 class="card-title" style="color: #0066cc; font-weight: bold;">Casablanca, Morocco</h5>
+          <p class="card-text" style="color: #666;">
+            Visit us at our office location in Casablanca. Click the link below to view the location on Google Maps.
+          </p>
+          <div class="location-info" style="text-align: left;">
+            <p style="margin: 10px 0;">
+              <i class="bi bi-geo-alt" style="font-size: 18px; color: #ff4a4a; margin-right: 10px;"></i>
+              <a href="https://www.google.com/maps/place/Casablanca,+Morocco/" target="_blank" style="color: #0066cc;">
+                View on Google Maps
+              </a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
